@@ -12,5 +12,5 @@ export const SITE = {
   refundDays: 14,
   updated: "30 October 2026",
   description:
-    "Five small Python modules that catch the failures autonomous agents hide behind green logs. Standard library only, MIT licensed, 29 tests.",
+    "Dependency-free, MIT-licensed Python reliability modules for autonomous agents: signed webhooks, quality gates, staleness detection, budget arbitration, and idempotent delivery.",
 } as const;

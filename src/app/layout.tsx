@@ -8,10 +8,12 @@ import "./globals.css";
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
+const PAGE_TITLE = "Python Reliability Toolkit for Autonomous AI Agents | Agents Kit";
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Agents Kit: stop your agents failing silently",
+    default: PAGE_TITLE,
     template: "%s | Agents Kit",
   },
   description: SITE.description,
@@ -29,13 +31,13 @@ export const metadata: Metadata = {
     type: "website",
     siteName: SITE.name,
     url: "/",
-    title: "Agents Kit: stop your agents failing silently",
+    title: PAGE_TITLE,
     description: SITE.description,
-    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Agents Kit: your agent says it worked. Nothing did." }],
+    images: [{ url: "/og.jpg", width: 1200, height: 630, alt: "Agents Kit: reliability primitives for autonomous Python agents." }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Agents Kit: stop your agents failing silently",
+    title: PAGE_TITLE,
     description: SITE.description,
     images: ["/og.jpg"],
   },
