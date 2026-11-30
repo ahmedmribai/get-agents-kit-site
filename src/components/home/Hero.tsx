@@ -24,8 +24,9 @@ export function Hero() {
           />
           <Reveal delay={0.5}>
             <p className="mt-7 max-w-[44ch] text-[1.15rem] leading-relaxed text-muted">
-              Five small Python modules that catch the failures autonomous agents hide behind healthy dashboards. Free,
-              MIT, standard library.
+              An open-source Python reliability toolkit for autonomous agents: signed webhook verification, quality
+              gates, staleness detection, budget arbitration, and idempotent delivery. Five dependency-free modules,
+              MIT licensed.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <Magnetic>
